@@ -16,6 +16,7 @@ const STATUS_LABELS: Record<CandidateStatus, string> = {
   hired: 'Принят',
   rejected: 'Отклонён',
   reserve: 'Резерв',
+  talent_pool: 'Пул талантов',
 }
 
 const STATUS_COLOR: Record<CandidateStatus, 'default' | 'warning' | 'success' | 'danger' | 'accent'> = {
@@ -28,6 +29,7 @@ const STATUS_COLOR: Record<CandidateStatus, 'default' | 'warning' | 'success' | 
   hired: 'success',
   rejected: 'danger',
   reserve: 'warning',
+  talent_pool: 'accent',
 }
 
 function scoreColor(score: number): 'success' | 'warning' | 'danger' {

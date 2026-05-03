@@ -15,6 +15,7 @@ const STATUS_LABELS: Record<CandidateStatus, string> = {
   hired: 'Принят',
   rejected: 'Отклонён',
   reserve: 'Резерв',
+  talent_pool: 'Пул талантов',
 }
 
 interface Props {
