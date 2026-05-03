@@ -99,6 +99,8 @@ export async function screenCandidate(candidateId: string): Promise<void> {
     invited_at: row.invited_at,
     applied_at: row.applied_at,
     updated_at: row.updated_at,
+    added_to_pool_at: row.added_to_pool_at ?? null,
+    talent_pool_note: row.talent_pool_note ?? null,
   }
   const job: Job = row.jobs
 
